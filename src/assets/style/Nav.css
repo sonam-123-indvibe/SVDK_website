@@ -1,0 +1,157 @@
+/* ================================
+   MODERN NEON GLASS NAVBAR
+================================ */
+
+.navbar {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    padding: 10px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background 0.4s ease, box-shadow 0.4s ease, backdrop-filter 0.4s ease;
+    backdrop-filter: blur(12px);
+    background: rgba(0,0,0,0.25); /* semi-transparent glass */
+    box-shadow: 0 0 25px rgba(0,255,255,0.15);
+}
+
+/* Solid Navbar on Scroll */
+.navbar.solid {
+    background: rgba(0,0,0,0.85);
+    box-shadow: 0 4px 20px rgba(0,255,255,0.3);
+}
+
+/* Transparent Default */
+.navbar.transparent {
+    background: rgba(0,0,0,0.15);
+    box-shadow: 0 0 15px rgba(0,255,255,0.1);
+}
+
+/* Logo */
+.logo {
+    font-size: 26px;
+    font-weight: 900;
+    color: #00eaff;
+    text-shadow: 0 0 10px #00eaff, 0 0 20px #00eaff;
+    letter-spacing: 1px;
+}
+
+/* Contact Info & Actions */
+.contact-info,
+.actions {
+    display: flex;
+    gap: 15px;
+}
+
+.contact-info a,
+.actions a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.contact-info a:hover,
+.actions a:hover {
+    color: #00eaff;
+    text-shadow: 0 0 10px #00eaff;
+}
+
+/* Buttons */
+.btn {
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid #00eaff;
+    color: #00eaff;
+}
+
+.btn-outline:hover {
+    background: #00eaff;
+    color: black;
+    box-shadow: 0 0 15px #00eaff, 0 0 25px #00eaff;
+}
+
+.btn-filled {
+    background: #00eaff;
+    border: none;
+    color: black;
+}
+
+.btn-filled:hover {
+    background: #00d4ff;
+    box-shadow: 0 0 15px #00d4ff, 0 0 25px #00d4ff;
+}
+
+/* Hamburger Menu */
+.hamburger {
+    display: none;
+    font-size: 28px;
+    color: #00eaff;
+    cursor: pointer;
+    text-shadow: 0 0 10px #00eaff;
+}
+
+/* Menu Links */
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    transition: max-height 0.4s ease;
+    overflow: hidden;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    position: relative;
+}
+
+.menu a::after {
+    content: '';
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: -3px;
+    left: 0;
+    background: #00eaff;
+    transition: 0.3s ease;
+}
+
+.menu a:hover::after {
+    width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .contact-info,
+    .actions {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .menu {
+        flex-direction: column;
+        background: rgba(0,0,0,0.8);
+        border-radius: 12px;
+        margin-top: 10px;
+    }
+
+    .menu.open {
+        max-height: 300px;
+    }
+}

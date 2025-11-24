@@ -1,0 +1,149 @@
+/* ================================
+   🔥 IT COMPANY DARK THEME
+   Unique Neon Glow + Dark Modern Colors
+================================ */
+
+/* 🌌 Dark Moving Gradient Background */
+.home {
+    position: relative;
+    width: 100%;
+    padding-top: 80px;
+    background: linear-gradient(135deg, #0a0014, #1a001f, #0d0025, #140012);
+    background-size: 400% 400%;
+    animation: bgMove 15s ease infinite;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+
+@keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* 🌫 Glass Container */
+.container {
+    position: relative;
+    z-index: 2;
+}
+
+.info-box {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    backdrop-filter: blur(14px);
+    padding: 35px;
+    border: 1px solid rgba(255, 215, 0, 0.2); /* golden border */
+    box-shadow: 0 0 30px rgba(255, 200, 0, 0.12);
+}
+
+/* 🌟 Rising Floating Circles (neon particles) */
+.circle {
+    position: absolute;
+    bottom: -100px;
+    width: 18px;
+    height: 18px;
+    background: radial-gradient(circle, #00ffaa67, #ff8d7e85); /* teal to coral */
+    border-radius: 50%;
+    animation: rise 6s linear infinite;
+    z-index: 1;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 0 20px #00FFAA, 0 0 35px #FFC700;
+}
+
+@keyframes rise {
+    0% { transform: translateY(0) scale(1); opacity: 1; }
+    100% { transform: translateY(-120vh) scale(1.3); opacity: 0; }
+}
+
+/* ================================
+   🔥 Text Styling
+================================ */
+
+.text_heading_h1 {
+    font-weight: 900;
+    font-size: 10px;
+    color: #FFC700; /* golden text */
+    text-shadow: 0 0 20px #FFC700, 0 0 40px #00FFAA;
+    letter-spacing: 1px;
+}
+
+.text_heading {
+    color: #FF8C7E; /* coral text */
+    font-size: 48px;
+    opacity: 0.9;
+    text-shadow: 0 0 12px #FF8C7E;
+}
+
+.text-section h2 {
+    font-weight: 800;
+    color: #A6FF00; /* lime neon */
+    text-shadow: 0 0 15px #A6FF00;
+}
+
+.text-section p {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #D0FFCCAA; /* light teal text */
+}
+
+/* ================================
+    🔥 Stats Section 
+================================ */
+
+.stats-section {
+    background: rgba(10, 0, 30, 0.85);
+    color: #fff;
+    backdrop-filter: blur(12px);
+    padding: 50px 0;
+    position: relative;
+    z-index: 1;
+}
+
+.stat-box {
+    background: rgba(255, 111, 97, 0.8); /* coral box */
+    padding: 30px;
+    border-radius: 20px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.15);
+}
+
+.stat-box:hover {
+    transform: translateY(-10px) scale(1.03);
+    /* box-shadow: 0 0 45px #00FFAA, 0 0 60px #FFC700; */
+}
+
+/* Neon Icons */
+.icon {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    color: #ffffff; /* coral neon */
+    /* text-shadow: 0 0 15px #FF8C7E, 0 0 25px #00FFAA; */
+}
+
+.counter {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #00FFAA; /* teal neon */
+    text-shadow: 0 0 12px #00FFAA;
+}
+
+/* ================================
+    🌄 Slider Image
+================================ */
+
+.slider-image {
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 18px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 0 25px rgba(0,255,170,0.25), 0 0 45px #FFC70020 inset;
+}
+
+.slider-image:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 45px #00FFAA, 0 0 70px #FF8C7E;
+}
