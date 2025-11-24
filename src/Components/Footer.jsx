@@ -11,7 +11,7 @@ const Footer = () => {
           {/* Company Info and Main Links */}
           <div className="col-md-4 mb-4">
           <h2 className="fw-bold">
-  <span className="text-info">IndVibe</span><span className="text-white"> Infotech</span>
+  <span className="text-info">SVDK</span><span className="text-white"> NextGen</span>
 </h2>
 
 
@@ -53,7 +53,7 @@ const Footer = () => {
 
         <hr className="border-secondary" />
         <p className="text-center m-0">
-        Trademark & Copyright © Since 2015 - Indvibe Infotech Pvt Ltd  - Largest Technology Services Company.
+        Trademark & Copyright © Since 2015 - SVDK NextGen Pvt Ltd  - Largest Technology Services Company.
         </p>
       </div>
     </footer>

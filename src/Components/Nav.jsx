@@ -14,6 +14,7 @@ function Nav() {
       <div className="container-fluid">
        <a className="navbar-brand text-white fw-bold m-0" href="/">
   <span style={{ color: '#00bcd4' }}>SVDK</span> 
+  <span style={{ color: '#ecf2f3ff', fontSize:"15px", marginLeft:"5px"}}>NextGen Systems</span> 
 </a>
 
         
